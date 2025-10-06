@@ -1,0 +1,85 @@
+# ==============================
+# Python & Virtual Environment
+# ==============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+env/
+venv/
+.venv/
+shared_env/
+
+# ==============================
+# OS Generated Files
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# IDE / Editor Config Files
+# ==============================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ==============================
+# Logs & Temporary Files
+# ==============================
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# ==============================
+# Media & Data Files
+# ==============================
+# Ignore large raw video files and frame outputs
+data/*.mp4
+data/*.mov
+data/*.avi
+data/*.mkv
+output_frames/
+outputs/
+
+# ==============================
+# Jupyter / Notebook Checkpoints
+# ==============================
+.ipynb_checkpoints/
+*.ipynb
+
+# ==============================
+# Environment Variables
+# ==============================
+.env
+.env.*
+*.secret
+*.key
+
+# ==============================
+# Test & Coverage Reports
+# ==============================
+.coverage
+.pytest_cache/
+htmlcov/
+.tox/
+nosetests.xml
+coverage.xml
+
+# ==============================
+# Miscellaneous
+# ==============================
+*.bak
+*.orig
+*.rej
+*.zip
+*.tar.gz
+*.rar
