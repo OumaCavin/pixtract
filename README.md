@@ -220,8 +220,7 @@ pixtract "data\video.mp4" -o "output_frames" -s 50 -d 0.98 -v
 
 ## 📜 License
 
-Licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
-
+This project is licensed under the **MIT License** — see the [LICENSE](https://github.com/rahaaatul/Pixtract/blob/main/LICENSE) file for details.
 ---
 
 ## 👤 Author
