@@ -22,11 +22,17 @@ It automates frame extraction, skips **blurry** or **duplicate** frames, and sup
 ## 🚀 Key Features
 
 ✅ Multi-format support – MP4, MOV, AVI, MKV
+
 ✅ Blur detection – Automatically filters unclear frames
+
 ✅ Duplicate removal – Avoids redundant frames
+
 ✅ Batch processing – Run across multiple videos
+
 ✅ Frame rotation – 0°, 90°, 180°, or 270°
+
 ✅ Dry-run mode – Test extraction without saving
+
 ✅ Verbose mode – Detailed logs for debugging
 
 ---
@@ -220,13 +226,18 @@ pixtract "data\video.mp4" -o "output_frames" -s 50 -d 0.98 -v
 
 ## 📜 License
 
+
 This project is licensed under the **MIT License** — see the [LICENSE](https://github.com/rahaaatul/Pixtract/blob/main/LICENSE) file for details.
+
 ---
 
 ## 👤 Author
 
 **Cavin Otieno Ouma**
+
 🎓 MIS Developer | Data Scientist | AI Enthusiast
+
 📧 [cavin.otieno012@gmail.com](mailto:cavin.otieno012@gmail.com)
+
 🌐 [GitHub: CavinOuma](https://github.com/CavinOuma)
 
